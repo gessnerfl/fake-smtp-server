@@ -1,25 +1,25 @@
 [versions]
 # Gradle plugins
-axionRelease      = "1.21.1"
-springBoot        = "4.0.5"
-sonarqube         = "7.2.3.7755"
-jib               = "3.5.3"
+axionRelease      = "1.21.5"
+springBoot        = "4.2.0"
+sonarqube         = "7.6.0.18749"
+jib               = "3.5.6"
 nodeGradle        = "7.1.0"
-benManesVersions  = "0.53.0"
+benManesVersions  = "0.67.0"
 
 # Production libraries
-commonsIo         = "2.21.0"
-snakeyaml         = "2.6"
-jaxbRuntime       = "4.0.7"
-springdocOpenapi  = "3.0.3"
-h2                = "2.4.240"
+commonsIo         = "2.22.0"
+snakeyaml         = "2.7"
+jaxbRuntime       = "4.0.10"
+springdocOpenapi  = "3.3.0"
+h2                = "2.5.252"
 
 # Runtime libraries
-micrometer        = "1.16.0"
+micrometer        = "1.18.0"
 
 # Test libraries
-asm               = "9.9.1"
-commonsLang3      = "3.20.0"
+asm               = "9.11.1"
+commonsLang3      = "3.22.0"
 hamcrest          = "3.0"
 
 [libraries]
@@ -40,4 +40,4 @@ springBoot       = { id = "org.springframework.boot",             version.ref = 
 sonarqube        = { id = "org.sonarqube",                        version.ref = "sonarqube" }
 jib              = { id = "com.google.cloud.tools.jib",           version.ref = "jib" }
 nodeGradle       = { id = "com.github.node-gradle.node",          version.ref = "nodeGradle" }
-benManesVersions = { id = "com.github.ben-manes.versions",       version.ref = "benManesVersions" }
+benManesVersions = { id = "io.github.ben-manes.versions",        version.ref = "benManesVersions" }
