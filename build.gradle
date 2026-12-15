@@ -82,8 +82,8 @@ node {
     nodeProjectDir = file("${project.projectDir}/webapp")
     npmInstallCommand = System.getenv("CI") ? 'ci' : 'install'
     download = true
-    version = "24.14.1"
-    npmVersion = "11.12.1"
+    version = "26.15.0"
+    npmVersion = "11.21.3"
 }
 
 tasks.register('webappClean', Delete) {

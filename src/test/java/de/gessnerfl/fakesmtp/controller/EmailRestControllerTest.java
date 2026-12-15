@@ -198,7 +198,7 @@ class EmailRestControllerTest {
 			assertTrue(dataRaw instanceof String);
 			var data = (String) dataRaw;
 			if (data.startsWith("event:")) {
-				assertEquals("event:connection-established\ndata:", data);
+				assertEquals("event:connection-established\ndata: ", data);
 				containsEventElement = true;
 			} else {
 				if (data.isBlank()) {
