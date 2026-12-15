@@ -1,3 +1,13 @@
+buildscript {
+    dependencies {
+        constraints {
+            classpath("com.google.guava:guava:33.7.2-jre") {
+                because("GHSA: CompactHashMap/CompactHashSet deserialization memory allocation (transitive via Gradle plugins)")
+            }
+        }
+    }
+}
+
 plugins {
     alias(libs.plugins.axionRelease)
     alias(libs.plugins.springBoot)
