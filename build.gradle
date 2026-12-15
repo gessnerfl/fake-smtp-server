@@ -144,6 +144,10 @@ sonar {
     }
 }
 
+tasks.named('sonarResolver') {
+    dependsOn(copyStaticAssets, copyTemplateAssets)
+}
+
 test {
     dependsOn(copyStaticAssets, copyTemplateAssets)
     useJUnitPlatform()
