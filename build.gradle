@@ -141,6 +141,7 @@ sonar {
         property "sonar.test.inclusions", "src/test/**/*.*, webapp/src/**/*.spec.ts, webapp/src/**/*.spec.tsx"
         property "sonar.javascript.lcov.reportPaths", "./webapp/coverage/lcov.info"
         property "sonar.coverage.exclusions", "webapp/src/setupTests.ts"
+        property "sonar.scanner.skipJreProvisioning", "true"
     }
 }
 
