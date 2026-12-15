@@ -136,7 +136,7 @@ export const handlers = [
 const server = setupServer(...handlers)
 
 beforeAll(() => {
-    server.listen({ onUnhandledRequest: 'bypass' })
+    server.listen({ onUnhandledFrame: 'bypass' })
 })
 afterEach(() => {
     server.resetHandlers()
