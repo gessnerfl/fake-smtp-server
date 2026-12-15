@@ -24,14 +24,14 @@ describe('EmailListPage', () => {
             shouldContainPage(testData.slice(0, 10))
         })
 
-        userEvent.click(screen.getByTitle("Go to next page"))
+        userEvent.click(screen.getByRole("button", { name: "Go to next page" }))
 
         expect(screen.getByText("Inbox")).toBeInTheDocument()
         await waitFor(() => {
             shouldContainPage(testData.slice(10, 10))
         })
 
-        userEvent.click(screen.getByTitle("Go to previous page"))
+        userEvent.click(screen.getByRole("button", { name: "Go to previous page" }))
 
         expect(screen.getByText("Inbox")).toBeInTheDocument()
         await waitFor(() => {
