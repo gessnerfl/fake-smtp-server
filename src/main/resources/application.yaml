@@ -19,7 +19,7 @@ spring:
       enabled: true
 
   datasource:
-    url: jdbc:h2:mem:mail
+    url: jdbc:h2:mem:mail-${random.uuid}
     username: admin
     password: Test1234
     driver-class-name: org.h2.Driver
