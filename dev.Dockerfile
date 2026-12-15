@@ -1,4 +1,4 @@
-FROM amazoncorretto:17.0.6-al2023
+FROM amazoncorretto:17.0.21-al2023
 
 RUN yum update -y
 
