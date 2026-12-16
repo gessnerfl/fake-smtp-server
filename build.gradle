@@ -1,7 +1,7 @@
 buildscript {
     dependencies {
         constraints {
-            classpath("com.google.guava:guava:33.7.2-jre") {
+            classpath("com.google.guava:guava:33.8.0-jre") {
                 because("GHSA: CompactHashMap/CompactHashSet deserialization memory allocation (transitive via Gradle plugins)")
             }
         }
