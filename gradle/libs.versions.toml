@@ -15,7 +15,7 @@ springdocOpenapi  = "3.3.0"
 h2                = "2.5.252"
 
 # Runtime libraries
-micrometer        = "1.18.0"
+micrometer        = "1.18.1"
 
 # Test libraries
 asm               = "9.11.1"
