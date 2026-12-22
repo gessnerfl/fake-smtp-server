@@ -1,7 +1,7 @@
 [versions]
 # Gradle plugins
 axionRelease      = "1.21.5"
-springBoot        = "4.2.0"
+springBoot        = "4.2.1"
 sonarqube         = "7.6.0.18749"
 jib               = "3.5.6"
 nodeGradle        = "7.1.0"
