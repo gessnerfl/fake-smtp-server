@@ -12,7 +12,7 @@ commonsIo         = "2.22.0"
 snakeyaml         = "2.7"
 jaxbRuntime       = "4.0.10"
 springdocOpenapi  = "3.3.0"
-h2                = "2.5.252"
+h2                = "2.6.260"
 
 # Runtime libraries
 micrometer        = "1.18.0"
