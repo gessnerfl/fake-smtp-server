@@ -11,7 +11,7 @@ benManesVersions  = "0.67.0"
 commonsIo         = "2.22.0"
 snakeyaml         = "2.7"
 jaxbRuntime       = "4.0.10"
-springdocOpenapi  = "3.3.0"
+springdocOpenapi  = "3.3.1"
 h2                = "2.5.252"
 
 # Runtime libraries
